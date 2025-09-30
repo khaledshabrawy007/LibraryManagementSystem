@@ -18,6 +18,7 @@ This is a simple, console-based application built with C# and .NET that simulate
 ## Project Structure
 
 The project is organized into logical folders to follow modern C# application design principles:
+```
 LibraryManagementSystem/
 ├── Models/              # Data structures: BaseItem, Book, DVD, Member
 ├── Interfaces/          # Contracts: IRepository<T>, IBorrowable
@@ -25,6 +26,7 @@ LibraryManagementSystem/
 ├── Services/            # Business logic: LibraryService, NotificationService
 ├── Utils/               # Helper utilities: Logger
 └── Program.cs           # Application entry point and demonstration
+```
 
 ***
 
